@@ -1,0 +1,14 @@
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\bin\Debug\net10.0\CalculadoraBasica.exe
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\bin\Debug\net10.0\CalculadoraBasica.deps.json
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\bin\Debug\net10.0\CalculadoraBasica.runtimeconfig.json
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\bin\Debug\net10.0\CalculadoraBasica.dll
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\bin\Debug\net10.0\CalculadoraBasica.pdb
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.AssemblyInfoInputs.cache
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.AssemblyInfo.cs
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.csproj.CoreCompileInputs.cache
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.dll
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\refint\CalculadoraBasica.dll
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.pdb
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\CalculadoraBasica.genruntimeconfig.cache
+C:\Users\Dell Latitude 5400\source\repos\CalculadoraBasica\CalculadoraBasica\obj\Debug\net10.0\ref\CalculadoraBasica.dll
